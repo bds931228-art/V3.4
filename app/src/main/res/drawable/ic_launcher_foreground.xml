@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chery-inspired Geometric Crest -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:pathData="M24,54 A30,18 0 1,0 84,54 A30,18 0 1,0 24,54 Z" />
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,32 L34,68 L42,68 L54,45 L66,68 L74,68 Z" />
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M43,58 L65,58 L62,63 L46,63 Z" />
+</vector>
